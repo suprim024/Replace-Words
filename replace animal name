@@ -1,0 +1,10 @@
+words=["donkey","horse","cat","dog"]
+with open ("animal.txt", "r") as file:
+    content = file.read()
+    
+for w in words:
+    content=content.replace(w, "#"*len(w))    
+# contentnew=content.replace(word, "#"*len(word))
+        
+with open("animal.txt", "w") as file:
+    file.write(content)
